@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Гифки</string>
+    <string name="gif_content_description">Анимация номер %1$d</string>
+    <string name="error_title">Не удалось загрузить данные</string>
+    <string name="error_retry">Повторить</string>
+    <string name="notification_channel_name">Выбор картинки</string>
+    <string name="notification_title">Вы выбрали картинку</string>
+    <string name="notification_text">Порядковый номер в списке: %1$d</string>
+</resources>
