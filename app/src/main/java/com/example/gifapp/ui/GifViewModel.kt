@@ -107,7 +107,6 @@ class GifViewModel(private val repository: GifRepository) : ViewModel() {
     }
 
     companion object {
-        /** Рецепт, как создать ViewModel с репозиторием из GifApp. */
         val Factory: ViewModelProvider.Factory = viewModelFactory {
             initializer {
                 val app = this[ViewModelProvider.AndroidViewModelFactory.APPLICATION_KEY] as GifApp
